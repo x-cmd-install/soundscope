@@ -35,22 +35,22 @@ Total: **3,847** lines of code across **16** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 191 · **Forks**: 6 · **Open issues**: 9 · **Contributors**: 2
+- **Stars**: 193 · **Forks**: 6 · **Open issues**: 10 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 78 · **Open PRs**: 1 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 270
+- **Releases**: 21 · **Merged PRs**: 78 · **Open PRs**: 1 · **Closed issues**: 9 · **Open issues**: 1 · **Commits**: 270
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 5 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-13 | 2 | 10 | 1 | 0 | 0 | 17 |
-| 90d | 2026-09-13 | 2 | 10 | 1 | 0 | 0 | 19 |
-| last180d | 2026-06-15 | 4 | 21 | 1 | 0 | 0 | 41 |
-| 360d | 2025-12-17 | 11 | 45 | 1 | 6 | 0 | 85 |
-| last720d | 2024-12-22 | 21 | 78 | 1 | 9 | 0 | 270 |
+| 30d | 2026-11-13 | 1 | 5 | 1 | 0 | 1 | 9 |
+| last60d | 2026-10-14 | 2 | 10 | 1 | 0 | 1 | 17 |
+| 90d | 2026-09-14 | 2 | 10 | 1 | 0 | 1 | 19 |
+| last180d | 2026-06-16 | 4 | 21 | 1 | 0 | 1 | 41 |
+| 360d | 2025-12-18 | 11 | 45 | 1 | 6 | 1 | 84 |
+| last720d | 2024-12-23 | 21 | 78 | 1 | 9 | 1 | 270 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for soundscope lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:01:18Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:49:55Z._
