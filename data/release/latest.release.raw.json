@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1311432,
       "digest": "sha256:63d74f06de839f0986aa7f69789cfdd455540793b4ac8ad852b1fd2c367b4f82",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T15:42:20Z",
       "updated_at": "2026-12-22T15:42:20Z",
       "browser_download_url": "https://github.com/bananaofhappiness/soundscope/releases/download/v1.13.0/soundscope-Linux-gnu-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1378049,
       "digest": "sha256:5ec3ec3770ae24f9162d2077e9c2d4ee9ac377e14be11993a3fe7e796aaea618",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-22T15:42:42Z",
       "updated_at": "2026-12-22T15:42:42Z",
       "browser_download_url": "https://github.com/bananaofhappiness/soundscope/releases/download/v1.13.0/soundscope-Linux-gnu-x86_64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1260119,
       "digest": "sha256:c02015355eddb7f8f1700f56289bcc7063bc602fcd92dcd3030e19fd9e588a28",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-22T15:48:35Z",
       "updated_at": "2026-12-22T15:48:38Z",
       "browser_download_url": "https://github.com/bananaofhappiness/soundscope/releases/download/v1.13.0/soundscope-macOS-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1338182,
       "digest": "sha256:41f917e3467ca392091af2f993cda53d6744e8a0c942de0d53a780260e2df74f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-22T15:48:39Z",
       "updated_at": "2026-12-22T15:48:40Z",
       "browser_download_url": "https://github.com/bananaofhappiness/soundscope/releases/download/v1.13.0/soundscope-macOS-x86_64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1302305,
       "digest": "sha256:19d937967502708246aef40183b22b78a0bbc2e982e318592eb52f554605be9e",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T15:46:22Z",
       "updated_at": "2026-12-22T15:46:23Z",
       "browser_download_url": "https://github.com/bananaofhappiness/soundscope/releases/download/v1.13.0/soundscope-Windows-gnu-x86_64.zip"
